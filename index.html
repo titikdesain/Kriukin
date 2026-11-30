@@ -4,9 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>Usus Kriukkk - Pesan Online Resmi</title>
-  <link rel="icon" href="https://lh3.googleusercontent.com/d/YOUR_LOGO_ID=s64">
   <style>
-    /* RESET TOTAL: HILANGKAN SCROLLBAR GANDA */
+    /* RESET TOTAL: LAYAR PENUH 100% TANPA TERPOTONG */
     html, body {
       margin: 0;
       padding: 0;
@@ -16,20 +15,28 @@
       background-color: #f8fafc;
     }
 
-    /* TEKNIK VIEWPORT CLIPPING: POTONG TEPAT BANNER GOOGLE DI ATAS */
+    /* POSISI PRESISI: HEADER UTUH & PAS DI ATAS */
     iframe {
-      position: absolute;
-      top: -42px; /* Mendorong banner Google setinggi 42px keluar layar ke atas */
+      position: fixed;
+      top: 0;
       left: 0;
+      bottom: 0;
+      right: 0;
       width: 100%;
-      height: calc(100% + 42px); /* Menambah tinggi agar footer bawah tidak terpotong */
+      height: 100%;
       border: none;
       display: block;
+      margin: 0;
+      padding: 0;
     }
   </style>
 </head>
 <body>
-  <!-- GANTI TAUTAN DI BAWAH DENGAN TAUTAN /exec GOOGLE APPS SCRIPT ANDA -->
-  <iframe src="https://script.google.com/macros/s/AKfycbz8wcDotcJP4-Zdtyz_VCAwPryfG60nHrgaxudpZ9nkhsxXZJWyodgN1pYw28_5xHo/exec"></iframe>
+  <!-- GANTI DENGAN LINK /exec GOOGLE APPS SCRIPT ANDA -->
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbz8wcDotcJP4-Zdtyz_VCAwPryfG60nHrgaxudpZ9nkhsxXZJWyodgN1pYw28_5xHo/exec"
+    allow="geolocation; camera; microphone; clipboard-read; clipboard-write;"
+    loading="eager">
+  </iframe>
 </body>
 </html>
